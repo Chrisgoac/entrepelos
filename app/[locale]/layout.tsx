@@ -10,6 +10,7 @@ import { SiteFooter } from '@/components/layout/site-footer';
 import { CookieBanner } from '@/components/layout/cookie-banner';
 import { StructuredData } from '@/components/seo/structured-data';
 import { business } from '@/content/config';
+import { Analytics } from '@vercel/analytics/next';
 import '../globals.css';
 
 const cormorant = Cormorant_Garamond({
@@ -62,6 +63,7 @@ export default async function LocaleLayout({
           <SiteFooter locale={locale} />
           <CookieBanner />
         </NextIntlClientProvider>
+        <Analytics />
       </body>
     </html>
   );
