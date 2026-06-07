@@ -15,7 +15,7 @@ export default async function ReservaPage({ params }: { params: Promise<{ locale
         <Button asChild className="rounded-full bg-gold text-charcoal">
           <a href={`tel:${business.phone}`}>{t('call')}</a>
         </Button>
-        <Button asChild variant="outline" className="rounded-full border-sand text-cream">
+        <Button asChild variant="outline" className="rounded-full border-sand text-cream bg-transparent hover:bg-cream/10">
           <a href={`https://wa.me/${business.whatsapp.replace(/[^0-9]/g, '')}`}>{t('whatsapp')}</a>
         </Button>
       </div>

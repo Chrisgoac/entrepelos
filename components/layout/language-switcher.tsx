@@ -10,7 +10,7 @@ export function LanguageSwitcher() {
   const switchTo = (target: 'ca' | 'es') => {
     const segments = pathname.split('/');
     segments[1] = target;
-    router.push(segments.join('/'));
+    router.push(segments.join('/') + window.location.hash);
   };
 
   return (

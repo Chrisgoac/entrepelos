@@ -15,7 +15,7 @@ export async function Hero({ locale }: { locale: string }) {
         <Button asChild className="rounded-full bg-gold text-charcoal hover:bg-gold/90">
           <Link href={`/${locale}/reserva`}>{t('ctaBook')}</Link>
         </Button>
-        <Button asChild variant="outline" className="rounded-full border-sand text-cream">
+        <Button asChild variant="outline" className="rounded-full border-sand text-cream bg-transparent hover:bg-cream/10">
           <Link href={`/${locale}#services`}>{t('ctaServices')}</Link>
         </Button>
       </div>
