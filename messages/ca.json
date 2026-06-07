@@ -1,0 +1,8 @@
+{
+  "nav": { "about": "Sobre nosaltres", "services": "Serveis", "gallery": "Galeria", "visit": "Visita'ns", "book": "Demanar cita" },
+  "hero": { "tagline": "Perruqueria unisex · Sant Boi de Llobregat", "ctaBook": "Demanar cita", "ctaServices": "Veure serveis" },
+  "footer": { "rights": "Tots els drets reservats", "legal": "Avís legal", "privacy": "Privacitat", "cookies": "Cookies" },
+  "cookies": { "text": "Utilitzem cookies per millorar la teva experiència.", "accept": "Accepto", "reject": "Rebutjo" },
+  "contact": { "name": "Nom", "email": "Correu", "message": "Missatge", "send": "Enviar", "success": "Missatge enviat. Gràcies!", "error": "Hi ha hagut un error. Torna-ho a provar.", "required": "Aquest camp no és vàlid" },
+  "reserva": { "heading": "Demanar cita", "soon": "Aviat podràs reservar la teva cita aquí. De moment, truca'ns o escriu-nos per WhatsApp.", "call": "Trucar", "whatsapp": "WhatsApp" }
+}
