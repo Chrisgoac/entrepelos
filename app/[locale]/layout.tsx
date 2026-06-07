@@ -5,6 +5,7 @@ import { setRequestLocale } from 'next-intl/server';
 import { Cormorant_Garamond, Jost } from 'next/font/google';
 import { routing } from '@/i18n/routing';
 import { SiteHeader } from '@/components/layout/site-header';
+import { SiteFooter } from '@/components/layout/site-footer';
 import '../globals.css';
 
 const cormorant = Cormorant_Garamond({
@@ -39,6 +40,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider>
           <SiteHeader locale={locale} />
           {children}
+          <SiteFooter locale={locale} />
         </NextIntlClientProvider>
       </body>
     </html>
