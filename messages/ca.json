@@ -1,0 +1,6 @@
+{
+  "nav": { "about": "Sobre nosaltres", "services": "Serveis", "gallery": "Galeria", "visit": "Visita'ns", "book": "Demanar cita" },
+  "hero": { "tagline": "Perruqueria unisex · Sant Boi de Llobregat", "ctaBook": "Demanar cita", "ctaServices": "Veure serveis" },
+  "footer": { "rights": "Tots els drets reservats", "legal": "Avís legal", "privacy": "Privacitat", "cookies": "Cookies" },
+  "cookies": { "text": "Utilitzem cookies per millorar la teva experiència.", "accept": "Accepto", "reject": "Rebutjo" }
+}
