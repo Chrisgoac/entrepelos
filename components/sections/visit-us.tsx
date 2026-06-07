@@ -1,6 +1,7 @@
 import { getContent } from '@/content';
 import { business } from '@/content/config';
 import { Reveal } from '@/components/motion/reveal';
+import { ContactForm } from './contact-form';
 
 export function VisitUs({ locale }: { locale: string }) {
   const c = getContent(locale);
@@ -26,6 +27,7 @@ export function VisitUs({ locale }: { locale: string }) {
               <p><a href={`https://wa.me/${business.whatsapp.replace(/[^0-9]/g, '')}`} className="text-cream hover:text-gold">WhatsApp</a></p>
             </div>
           </div>
+          <div className="mt-8"><ContactForm /></div>
         </Reveal>
         <Reveal delay={0.1}>
           <iframe
