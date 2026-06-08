@@ -27,8 +27,17 @@ export const es: SiteContent = {
     { src: '/gallery/placeholder-2.jpg', alt: 'Trabajo de color' },
     { src: '/gallery/placeholder-3.jpg', alt: 'Corte y peinado' },
   ]},
-  reviews: { heading: 'Reseñas', items: [
-    { author: 'María', text: 'El mejor trato del barrio. Siempre salgo encantada.' },
-  ]},
+  reviews: {
+    heading: 'Reseñas',
+    summary: { rating: '4,6', count: 131, source: 'Google' },
+    items: [
+      { author: 'Opinión en Google', rating: 5, text: 'Son muy buenas profesionales. He quedado muy contenta, son muy amables.' },
+      { author: 'Opinión en Google', rating: 5, text: 'Peluquería muy profesional, trato agradable y educado. Yo y mi familia hace tiempo que vamos.' },
+      { author: 'Opinión en Google', rating: 5, text: 'Mi experiencia, desde hace unos 10 años, es genial: siempre salgo perfecta.' },
+      { author: 'Opinión en Google', rating: 5, text: 'Destacar la sensibilidad que muestran con personas de atención especial. Las mechas balayage, perfectas.' },
+      { author: 'Opinión en Google', rating: 5, text: 'Todo perfecto como siempre: profesionalidad, dedicación, amabilidad, cercanía… Te sientes como en casa.' },
+      { author: 'Opinión en Google', rating: 5, text: 'Los tres peluqueros son increíbles: te escuchan de verdad y te aconsejan, tratan tu pelo con mimo.' },
+    ],
+  },
   visit: { heading: 'Visítanos', addressLabel: 'Dirección', hoursLabel: 'Horario', contactLabel: 'Contacto' },
 };

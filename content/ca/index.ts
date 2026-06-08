@@ -27,8 +27,17 @@ export const ca: SiteContent = {
     { src: '/gallery/placeholder-2.jpg', alt: 'Treball de color' },
     { src: '/gallery/placeholder-3.jpg', alt: 'Tall i pentinat' },
   ]},
-  reviews: { heading: 'Ressenyes', items: [
-    { author: 'Maria', text: 'El millor tracte del barri. Sempre surto encantada.' },
-  ]},
+  reviews: {
+    heading: 'Ressenyes',
+    summary: { rating: '4,6', count: 131, source: 'Google' },
+    items: [
+      { author: 'Opinió a Google', rating: 5, text: 'Són molt bones professionals. He quedat molt contenta, són molt amables.' },
+      { author: 'Opinió a Google', rating: 5, text: 'Perruqueria molt professional, tracte agradable i educat. Jo i la meva família fa temps que hi anem.' },
+      { author: 'Opinió a Google', rating: 5, text: 'La meva experiència, des de fa uns 10 anys, és genial: sempre surto perfecta.' },
+      { author: 'Opinió a Google', rating: 5, text: 'Cal destacar la sensibilitat que mostren amb persones d\'atenció especial. Les metxes balayage, perfectes.' },
+      { author: 'Opinió a Google', rating: 5, text: 'Tot perfecte com sempre: professionalitat, dedicació, amabilitat, proximitat… Et sents com a casa.' },
+      { author: 'Opinió a Google', rating: 5, text: 'Els tres perruquers són increïbles: t\'escolten de debò i t\'aconsellen, tracten el teu cabell amb cura.' },
+    ],
+  },
   visit: { heading: 'Visita\'ns', addressLabel: 'Adreça', hoursLabel: 'Horari', contactLabel: 'Contacte' },
 };
